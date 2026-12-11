@@ -1,0 +1,38 @@
+requires [capability("capability.invoke")];
+let e_musc_pelvic_floor_emf = capability.invoke("hypermedia.electromagnetics.compile_emf", {
+    origin: [-0.08436, -0.10211, -0.08136],
+    voxel_size: 0.02109,
+    grid_dims: [1, 1, 1],
+    epoch_s: 1700000000.0,
+    constitutive: {
+        epsilon_r: 55.0,
+        mu_r: 1.0,
+        conductivity_s_per_m: 0.75,
+        model: "Gabriel-Gabriel-4-Cole-Cole",
+        label: "human_striated_sarcomeric_myofibril_fascicle"
+    },
+    dipoles: [
+        {
+            position: [0.0, -0.01775, 0.003],
+            current_dipole_moment_a_m: [0.0008, -0.0012, 0.0005],
+            carrier_hz: 50.0,
+            potential_v: 0.0025,
+            label: "motor_unit_action_potential_emg_dipole"
+        }
+    ],
+    sources: [
+        { position: [0.0, 0.00756, 0.03674], e_amplitude: [0.45, 0.09, 0.05], wavelength_nm: 544.0, phase: 0.0, stokes: [0.14, 0.03, 0.01] },
+        { position: [0.0, -0.04306, 0.03674], e_amplitude: [0.40, 0.08, 0.04], wavelength_nm: 582.0, phase: 0.25, stokes: [0.12, 0.02, 0.01] },
+        { position: [0.02531, -0.01775, 0.02831], e_amplitude: [0.82, 0.11, 0.06], wavelength_nm: 760.0, phase: 0.50, stokes: [0.09, 0.01, 0.0] },
+        { position: [-0.02531, -0.01775, 0.02831], e_amplitude: [0.60, 0.09, 0.04], wavelength_nm: 1450.0, phase: 0.75, stokes: [0.05, 0.0, 0.0] }
+    ]
+});
+let e_musc_pelvic_floor_ver = capability.invoke("hypermedia.electromagnetics.verify_emf", { emf: e_musc_pelvic_floor_emf });
+let e_musc_pelvic_floor_memf = capability.invoke("hypermedia.surface.bind_emf_material_10d", {
+    material_id: 1,
+    emf_digest_blake3: e_musc_pelvic_floor_ver.index_digest_blake3,
+    validity_mask: 31,
+    epistemic_class: "BIOPHYSICAL_PROSPECT",
+    default_standpoint: "HumanPhotopicD65"
+});
+let mut asset = { files: [ { key: "musc-pelvic-floor-v4.emf", resource: e_musc_pelvic_floor_emf }, { key: "musc-pelvic-floor.memf", resource: e_musc_pelvic_floor_memf.binding } ] };

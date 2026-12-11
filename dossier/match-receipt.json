@@ -1,0 +1,2574 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3",
+  "handoff_bytes": 75020,
+  "handoff_sha256": "eb0af351dd5eb5349aa046bb6e6bae18971e65f4b4b926bee3c929cf9661355b",
+  "checked_at": "2026-11-30T07:40:15.416239+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\author.py",
+      "bytes": 16333,
+      "sha256": "645baf1f1fc324c9804e4f8fa45624c29e32625781de01db5e550d600ac6819b",
+      "claimed": "645baf1f1fc324c9804e4f8fa45624c29e32625781de01db5e550d600ac6819b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\canonical-native-topology.json",
+      "bytes": 10704,
+      "sha256": "4b6e316566001b59a7756dcaae15f8d0867cd27d2008c26c180f13282b128fd8",
+      "claimed": "4b6e316566001b59a7756dcaae15f8d0867cd27d2008c26c180f13282b128fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\canonical-pack.vibe",
+      "bytes": 6726,
+      "sha256": "c6985265550059eb6effbe1d5423a6e8ab2cd98fb196d1aa0373e268e2278686",
+      "claimed": "c6985265550059eb6effbe1d5423a6e8ab2cd98fb196d1aa0373e268e2278686"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\element.compile.log",
+      "bytes": 861,
+      "sha256": "e441a356cea5e8782f75dbf518fa74ca1e2d4b32e75f28960988da0507d29855",
+      "claimed": "e441a356cea5e8782f75dbf518fa74ca1e2d4b32e75f28960988da0507d29855"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\element.n3",
+      "bytes": 31955,
+      "sha256": "aec8e2f2b585b7eebd862071e0099dd6446244c677c648ba24b08d86ef5fdcde",
+      "claimed": "aec8e2f2b585b7eebd862071e0099dd6446244c677c648ba24b08d86ef5fdcde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\element.q42",
+      "bytes": 8732,
+      "sha256": "53cd6c9deee0fe1317ffbe8c26df428aba90f37c22d8989ff129b7e2b8bcfa73",
+      "claimed": "53cd6c9deee0fe1317ffbe8c26df428aba90f37c22d8989ff129b7e2b8bcfa73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\element.shacl.ttl",
+      "bytes": 600,
+      "sha256": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5",
+      "claimed": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\element.shex",
+      "bytes": 340,
+      "sha256": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4",
+      "claimed": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\anatomy\\pelvis.10d",
+      "bytes": 389184,
+      "sha256": "9a7728bbe2c791a6e3e361efa0994704bf02e0b9a33383881a1a360465b5bc98",
+      "claimed": "9a7728bbe2c791a6e3e361efa0994704bf02e0b9a33383881a1a360465b5bc98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\canonical-native-topology.json",
+      "bytes": 10704,
+      "sha256": "4b6e316566001b59a7756dcaae15f8d0867cd27d2008c26c180f13282b128fd8",
+      "claimed": "4b6e316566001b59a7756dcaae15f8d0867cd27d2008c26c180f13282b128fd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 222656,
+      "sha256": "ccd1b1051b8d840a5f4e2e042ee7787e03fc7b26f1c06f800e5c5461d58466d2",
+      "claimed": "ccd1b1051b8d840a5f4e2e042ee7787e03fc7b26f1c06f800e5c5461d58466d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 148032,
+      "sha256": "8bb1cbfbe70ee18ffc202d8db7abbf2b78bf752542696320966ecc3cd2813dc0",
+      "claimed": "8bb1cbfbe70ee18ffc202d8db7abbf2b78bf752542696320966ecc3cd2813dc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 214912,
+      "sha256": "a101642cd790de47357b958c734b11b15e79a888a4912630fc71972040fb0774",
+      "claimed": "a101642cd790de47357b958c734b11b15e79a888a4912630fc71972040fb0774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\element.n3",
+      "bytes": 31955,
+      "sha256": "aec8e2f2b585b7eebd862071e0099dd6446244c677c648ba24b08d86ef5fdcde",
+      "claimed": "aec8e2f2b585b7eebd862071e0099dd6446244c677c648ba24b08d86ef5fdcde"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\element.q42",
+      "bytes": 8732,
+      "sha256": "53cd6c9deee0fe1317ffbe8c26df428aba90f37c22d8989ff129b7e2b8bcfa73",
+      "claimed": "53cd6c9deee0fe1317ffbe8c26df428aba90f37c22d8989ff129b7e2b8bcfa73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\element.shacl.ttl",
+      "bytes": 600,
+      "sha256": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5",
+      "claimed": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\element.shex",
+      "bytes": 340,
+      "sha256": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4",
+      "claimed": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 6352768,
+      "sha256": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379",
+      "claimed": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8732,
+      "sha256": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd",
+      "claimed": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.sdfb",
+      "bytes": 368704,
+      "sha256": "4774a8dacc8b5088a8bd82bba4dd9276313ff977ad24b0564ad8c7a9bc1d80aa",
+      "claimed": "4774a8dacc8b5088a8bd82bba4dd9276313ff977ad24b0564ad8c7a9bc1d80aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\history\\unscored-exact-primary\\axial-pelvic-floor-urogenital-anorectal-hiatuses.json",
+      "bytes": 1485,
+      "sha256": "0b8fcfee614e3ff88640479e9d81d3a9b204ee81b6567fb83ad8784dad80a6ad",
+      "claimed": "0b8fcfee614e3ff88640479e9d81d3a9b204ee81b6567fb83ad8784dad80a6ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\history\\unscored-exact-primary\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "3303ecd86e9f33aa2c25dc2e296fd27fd6b7d3d8e6e570da6bd60b30e5b6682b",
+      "claimed": "3303ecd86e9f33aa2c25dc2e296fd27fd6b7d3d8e6e570da6bd60b30e5b6682b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\history\\unscored-exact-primary\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "91fa5595d6828dab10339ea0719a826878d17ce196e8003d9207de59699cab0d",
+      "claimed": "91fa5595d6828dab10339ea0719a826878d17ce196e8003d9207de59699cab0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\layer-and-sphincter-proof.json",
+      "bytes": 24584,
+      "sha256": "d75aa6130e94d09373b4bb121826c8bcc4d905ef47f941f84dc00e56d91aa7ae",
+      "claimed": "d75aa6130e94d09373b4bb121826c8bcc4d905ef47f941f84dc00e56d91aa7ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\left-registered-occupied-interface.json",
+      "bytes": 41124,
+      "sha256": "86a5362960eaab788f65f916e020028a21f0876d13f8c9f33cfd155977d23128",
+      "claimed": "86a5362960eaab788f65f916e020028a21f0876d13f8c9f33cfd155977d23128"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\manifest.q42.yaml",
+      "bytes": 1288,
+      "sha256": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9",
+      "claimed": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\materials\\left-ischioanal-adipose.bsdf.json",
+      "bytes": 737,
+      "sha256": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa",
+      "claimed": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\materials\\pelvic-soft-tissue.bsdf.json",
+      "bytes": 737,
+      "sha256": "7243df8b2ead56752a514f41a945aa823e797071c7bea1dc5086ae019fc39823",
+      "claimed": "7243df8b2ead56752a514f41a945aa823e797071c7bea1dc5086ae019fc39823"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\materials\\right-ischioanal-adipose.bsdf.json",
+      "bytes": 737,
+      "sha256": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa",
+      "claimed": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\native-vault-readback.json",
+      "bytes": 46410,
+      "sha256": "cd8ec3f8b204d4c372a86db73241f859c87f943cb7fde78072c315f77245eb7d",
+      "claimed": "cd8ec3f8b204d4c372a86db73241f859c87f943cb7fde78072c315f77245eb7d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0",
+      "claimed": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff",
+      "claimed": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf",
+      "claimed": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db",
+      "claimed": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_fossa_adipose.10d",
+      "bytes": 21824,
+      "sha256": "ff323b839ea1bb9cbaf7047f220fbdb091568b87f39fc3e2666f94df93c836ba",
+      "claimed": "ff323b839ea1bb9cbaf7047f220fbdb091568b87f39fc3e2666f94df93c836ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_fossa_fascia.10d",
+      "bytes": 35584,
+      "sha256": "bff115485740f2e3c4d0ae036daea15670e48028a5f815d82dd572c7ef42b463",
+      "claimed": "bff115485740f2e3c4d0ae036daea15670e48028a5f815d82dd572c7ef42b463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_fossa_outer.10d",
+      "bytes": 23936,
+      "sha256": "c6b7f1573086f00755eba31e9a1d04f9f7d30b39ddaf380da6f53a81757b776b",
+      "claimed": "c6b7f1573086f00755eba31e9a1d04f9f7d30b39ddaf380da6f53a81757b776b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c",
+      "claimed": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6",
+      "claimed": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699",
+      "claimed": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656",
+      "claimed": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043",
+      "claimed": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444",
+      "claimed": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9",
+      "claimed": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_fossa_adipose.10d",
+      "bytes": 23424,
+      "sha256": "c9e5a981ec2d8511f6e186819bf6df6a803d0fa7afcb3563ef392e38e97d0a83",
+      "claimed": "c9e5a981ec2d8511f6e186819bf6df6a803d0fa7afcb3563ef392e38e97d0a83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_fossa_fascia.10d",
+      "bytes": 35008,
+      "sha256": "3c68a19a8c908845d66acfeaba9cc941e747a8c2e3266be4cd7bb8a26a2991a8",
+      "claimed": "3c68a19a8c908845d66acfeaba9cc941e747a8c2e3266be4cd7bb8a26a2991a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_fossa_outer.10d",
+      "bytes": 23168,
+      "sha256": "b4c77e9b67891e4e5eb63c3ebd79a472cd0c9e7842c6bce033c4a6f16c9f76f3",
+      "claimed": "b4c77e9b67891e4e5eb63c3ebd79a472cd0c9e7842c6bce033c4a6f16c9f76f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d",
+      "claimed": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743",
+      "claimed": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee",
+      "claimed": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249",
+      "claimed": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93",
+      "claimed": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\proof\\left-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f",
+      "claimed": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7",
+      "claimed": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\registered-cavity-proof.json",
+      "bytes": 176910,
+      "sha256": "6ab2ea5a34e07f369c9909d4483ec58e6df71d8edb8ffaf686d22a393e7342ae",
+      "claimed": "6ab2ea5a34e07f369c9909d4483ec58e6df71d8edb8ffaf686d22a393e7342ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\right-registered-occupied-interface.json",
+      "bytes": 41159,
+      "sha256": "659b7cfe5022c4e2007be7ab66e80baa3f416beca049d37f4ab8e236a12ab800",
+      "claimed": "659b7cfe5022c4e2007be7ab66e80baa3f416beca049d37f4ab8e236a12ab800"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-left-ischioanal-fascial-interface.json",
+      "bytes": 1496,
+      "sha256": "9d3e99db9c03509616555fc1a9b850d5cd6781e140fe7c21652a7602d2cb80c1",
+      "claimed": "9d3e99db9c03509616555fc1a9b850d5cd6781e140fe7c21652a7602d2cb80c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-left-ischioanal-intact-adipose.json",
+      "bytes": 1086,
+      "sha256": "82fdcc983459ee6e2d2cec5131c28ec1a7d7953ab112ae302f8e070a8285157c",
+      "claimed": "82fdcc983459ee6e2d2cec5131c28ec1a7d7953ab112ae302f8e070a8285157c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-right-ischioanal-fascial-interface.json",
+      "bytes": 1499,
+      "sha256": "e9d9ceca9579e23173510f1197af45a69187b88838ae843575256d854b99f091",
+      "claimed": "e9d9ceca9579e23173510f1197af45a69187b88838ae843575256d854b99f091"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-right-ischioanal-intact-adipose.json",
+      "bytes": 1086,
+      "sha256": "d07a14233c7a3e9d5a8322773e3d0fcadd691d71fcbfeea623175965e740f4cc",
+      "claimed": "d07a14233c7a3e9d5a8322773e3d0fcadd691d71fcbfeea623175965e740f4cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-transverse-anorectal-hiatus.json",
+      "bytes": 1488,
+      "sha256": "96d293b98583f96731d6a98c210c096662a9241164004ab9711c798d8eb8545d",
+      "claimed": "96d293b98583f96731d6a98c210c096662a9241164004ab9711c798d8eb8545d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\sections\\axial-transverse-urogenital-hiatus.json",
+      "bytes": 1484,
+      "sha256": "266fc4cf3926e35f2e8805beb9b4210831f10005bf09a7769613756f20549210",
+      "claimed": "266fc4cf3926e35f2e8805beb9b4210831f10005bf09a7769613756f20549210"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\anorectal.vibe",
+      "bytes": 177396,
+      "sha256": "78eeb0ed8b53d225f521fe5c038613d7d5756bee23df78e6587021a2e1285f28",
+      "claimed": "78eeb0ed8b53d225f521fe5c038613d7d5756bee23df78e6587021a2e1285f28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\author.py",
+      "bytes": 16333,
+      "sha256": "645baf1f1fc324c9804e4f8fa45624c29e32625781de01db5e550d600ac6819b",
+      "claimed": "645baf1f1fc324c9804e4f8fa45624c29e32625781de01db5e550d600ac6819b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\dissection-left.vibe",
+      "bytes": 48682,
+      "sha256": "b241e61ad0ef0ffb5e08fd8cb836af6dec75f952b04b6cd01bc16752966b7dc4",
+      "claimed": "b241e61ad0ef0ffb5e08fd8cb836af6dec75f952b04b6cd01bc16752966b7dc4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\dissection-right.vibe",
+      "bytes": 50159,
+      "sha256": "fc004968c9d260452ab56d4f897bb075acd15dc9c6c983f9446b8862276ae911",
+      "claimed": "fc004968c9d260452ab56d4f897bb075acd15dc9c6c983f9446b8862276ae911"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\intact-left.vibe",
+      "bytes": 25556,
+      "sha256": "28fc3b8a3dc608905caf9c7b8f3ea433aa9439fa2249de188fb0e7e2401488ca",
+      "claimed": "28fc3b8a3dc608905caf9c7b8f3ea433aa9439fa2249de188fb0e7e2401488ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\intact-right.vibe",
+      "bytes": 26264,
+      "sha256": "955593f5cbd72d72af873b9bd5bd6c28ea15c48f01f9312e869e957bb00770d0",
+      "claimed": "955593f5cbd72d72af873b9bd5bd6c28ea15c48f01f9312e869e957bb00770d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\layer_proof.py",
+      "bytes": 5517,
+      "sha256": "4311e4691adb1977edf9357036657d7e350b4f9d076a0e17191264f4cbd55a7a",
+      "claimed": "4311e4691adb1977edf9357036657d7e350b4f9d076a0e17191264f4cbd55a7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\musc-pelvic-floor-perineum-r3-native-exact-occupied-primary-controls.vibe",
+      "bytes": 826,
+      "sha256": "a83d7519730d1afcd284826070361a793aa5ee966e2977859f20510c90903b7b",
+      "claimed": "a83d7519730d1afcd284826070361a793aa5ee966e2977859f20510c90903b7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\native-j-geometry.vibe",
+      "bytes": 581075,
+      "sha256": "a38dee116ea7510e84dfad27709ca0b235aec18758b2880a1e8c1b89f6be3ce9",
+      "claimed": "a38dee116ea7510e84dfad27709ca0b235aec18758b2880a1e8c1b89f6be3ce9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\native-j-whole.vibe",
+      "bytes": 581449,
+      "sha256": "065614de97ff1d667d696dc1a67a1ba31cb265444175a1455dc03e30fc44ec36",
+      "claimed": "065614de97ff1d667d696dc1a67a1ba31cb265444175a1455dc03e30fc44ec36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\native_cap.py",
+      "bytes": 6566,
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "claimed": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\native_pipeline.py",
+      "bytes": 16714,
+      "sha256": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44",
+      "claimed": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\physical.py",
+      "bytes": 13544,
+      "sha256": "edf517ab3c963be5d2c06ae7e7a6c48428e102b4b3d833e76ab0f890df7bd7f9",
+      "claimed": "edf517ab3c963be5d2c06ae7e7a6c48428e102b4b3d833e76ab0f890df7bd7f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\release.py",
+      "bytes": 12166,
+      "sha256": "e5dbf76f3ff6bebae7d7ad2ab803c84535686e4f03a68bb5b3f144135c5b46a2",
+      "claimed": "e5dbf76f3ff6bebae7d7ad2ab803c84535686e4f03a68bb5b3f144135c5b46a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\semantics.py",
+      "bytes": 11925,
+      "sha256": "b110f2b3959edb193ab9489bcb05256f39e7e87169928e6edd8bc8998b8f10d5",
+      "claimed": "b110f2b3959edb193ab9489bcb05256f39e7e87169928e6edd8bc8998b8f10d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source\\urogenital.vibe",
+      "bytes": 177019,
+      "sha256": "875a1a35a974d9ceca2a7680e3f8dfa6315b1caf54eedd46f5e76a48de78894e",
+      "claimed": "875a1a35a974d9ceca2a7680e3f8dfa6315b1caf54eedd46f5e76a48de78894e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\source-register.json",
+      "bytes": 1143,
+      "sha256": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a",
+      "claimed": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\spatial-rules.n3",
+      "bytes": 460,
+      "sha256": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520",
+      "claimed": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\species.md",
+      "bytes": 954,
+      "sha256": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722",
+      "claimed": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\anorectal-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601",
+      "claimed": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\anorectal-hiatus.sdfb",
+      "bytes": 216640,
+      "sha256": "4cabb7816ae466f0a825a4c7292f4518bc07afb1bdcb688c7caf1d391592bdb5",
+      "claimed": "4cabb7816ae466f0a825a4c7292f4518bc07afb1bdcb688c7caf1d391592bdb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae",
+      "claimed": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\dissection-left-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "ab256f09f00091149c5bd3e517512889b19389dcc027b1d6b7779b0a778fb9b3",
+      "claimed": "ab256f09f00091149c5bd3e517512889b19389dcc027b1d6b7779b0a778fb9b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\dissection-right-ischioanal.10d",
+      "bytes": 1684736,
+      "sha256": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43",
+      "claimed": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\dissection-right-ischioanal.sdfb",
+      "bytes": 1648576,
+      "sha256": "db6e0b29afaf79bde1e3e216a9c2d7e789259e3af6e16fddcf24bcd15bbe0dd0",
+      "claimed": "db6e0b29afaf79bde1e3e216a9c2d7e789259e3af6e16fddcf24bcd15bbe0dd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\intact-left-ischioanal.10d",
+      "bytes": 426304,
+      "sha256": "18fbdab3d3c11ca3c946d6972412a1c3b76de1c9ee426891a4029b8d95327653",
+      "claimed": "18fbdab3d3c11ca3c946d6972412a1c3b76de1c9ee426891a4029b8d95327653"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\intact-left-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "5ae425c15192b55d31ed348960169d299acb4faccf18a0d0e0c5949197ec3def",
+      "claimed": "5ae425c15192b55d31ed348960169d299acb4faccf18a0d0e0c5949197ec3def"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\intact-right-ischioanal.10d",
+      "bytes": 427968,
+      "sha256": "c8b7b787d6d8600c570dfef806e02985c7877665abde1f05dc5d27e5d2be1e13",
+      "claimed": "c8b7b787d6d8600c570dfef806e02985c7877665abde1f05dc5d27e5d2be1e13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\intact-right-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "15ece2460dbfc8ef8cbdde257c65002632f81970d76599abd7cd8852b1aa0af3",
+      "claimed": "15ece2460dbfc8ef8cbdde257c65002632f81970d76599abd7cd8852b1aa0af3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\urogenital-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e",
+      "claimed": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\windows\\urogenital-hiatus.sdfb",
+      "bytes": 216640,
+      "sha256": "bf097b012ab0b6deeca7f87cf4c016f2937d60c72b23cfd8dc8bb99749509876",
+      "claimed": "bf097b012ab0b6deeca7f87cf4c016f2937d60c72b23cfd8dc8bb99749509876"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.compile.log",
+      "bytes": 1302,
+      "sha256": "efc203bfbcebac48bef626f0a76db68fe3259e587cb50cae76199e2a0e5f5383",
+      "claimed": "efc203bfbcebac48bef626f0a76db68fe3259e587cb50cae76199e2a0e5f5383"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 33632216,
+      "sha256": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152",
+      "claimed": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.html",
+      "bytes": 26219364,
+      "sha256": "9d70e86a5c098b0713caf9dc959a9541d2bf7772d24301d87d676d55b35f9af4",
+      "claimed": "9d70e86a5c098b0713caf9dc959a9541d2bf7772d24301d87d676d55b35f9af4"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8732,
+      "sha256": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd",
+      "claimed": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\layer-and-sphincter-proof.json",
+      "bytes": 24584,
+      "sha256": "d75aa6130e94d09373b4bb121826c8bcc4d905ef47f941f84dc00e56d91aa7ae",
+      "claimed": "d75aa6130e94d09373b4bb121826c8bcc4d905ef47f941f84dc00e56d91aa7ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\left-registered-occupied-interface.json",
+      "bytes": 41124,
+      "sha256": "86a5362960eaab788f65f916e020028a21f0876d13f8c9f33cfd155977d23128",
+      "claimed": "86a5362960eaab788f65f916e020028a21f0876d13f8c9f33cfd155977d23128"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\manifest.q42.yaml",
+      "bytes": 1288,
+      "sha256": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9",
+      "claimed": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\native-model-validation.json",
+      "bytes": 3861,
+      "sha256": "7accb71e0f01b48f43c93e3351fb4fc8c076dca8dc679f21d9f423c8bb3ccbe7",
+      "claimed": "7accb71e0f01b48f43c93e3351fb4fc8c076dca8dc679f21d9f423c8bb3ccbe7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\native-vault-readback.json",
+      "bytes": 46410,
+      "sha256": "cd8ec3f8b204d4c372a86db73241f859c87f943cb7fde78072c315f77245eb7d",
+      "claimed": "cd8ec3f8b204d4c372a86db73241f859c87f943cb7fde78072c315f77245eb7d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\native-verify.json",
+      "bytes": 14632,
+      "sha256": "5e4f6b19481ba6ed34f0dc6ae867540707e186405d1dd3b143c1a8d3d6858175",
+      "claimed": "5e4f6b19481ba6ed34f0dc6ae867540707e186405d1dd3b143c1a8d3d6858175"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\pack.log",
+      "bytes": 755,
+      "sha256": "8456841aaf28194768ec0db64829d3bfbb460738c5aebdc42e5b19c65ce11f26",
+      "claimed": "8456841aaf28194768ec0db64829d3bfbb460738c5aebdc42e5b19c65ce11f26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\parameter-ledger.json",
+      "bytes": 3890,
+      "sha256": "396d25805076496db15a47c67c1a2b9784b00bcaa0480d20be4cb74790827a60",
+      "claimed": "396d25805076496db15a47c67c1a2b9784b00bcaa0480d20be4cb74790827a60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview\\front-view-assumed.png",
+      "bytes": 365145,
+      "sha256": "853c995f00cec96253d43a71ebdc8cbe2f62c1f82414b6e187c0f39652bd17af",
+      "claimed": "853c995f00cec96253d43a71ebdc8cbe2f62c1f82414b6e187c0f39652bd17af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview\\index.html",
+      "bytes": 1497308,
+      "sha256": "5e818b170c6fa16b773fca8e1fc4e4e7d7c315a576f14de0d1ff9b4d0616c570",
+      "claimed": "5e818b170c6fa16b773fca8e1fc4e4e7d7c315a576f14de0d1ff9b4d0616c570"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview\\review-receipt.json",
+      "bytes": 4037,
+      "sha256": "743c481a1979a6cd13179b0caa664b0f74dfc9112e430af3d51ba103e41da313",
+      "claimed": "743c481a1979a6cd13179b0caa664b0f74dfc9112e430af3d51ba103e41da313"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview\\side-view-assumed.png",
+      "bytes": 280762,
+      "sha256": "bb8efc5f7bb628604f663e17c181dca0de2ed587ec59aa5a0b956900a24506e9",
+      "claimed": "bb8efc5f7bb628604f663e17c181dca0de2ed587ec59aa5a0b956900a24506e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview\\three-quarter-view-assumed.png",
+      "bytes": 459577,
+      "sha256": "0dc9a28f7bf1560449ce14b922832a95f01e5abaa734283e474b066400f7083f",
+      "claimed": "0dc9a28f7bf1560449ce14b922832a95f01e5abaa734283e474b066400f7083f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\preview.log",
+      "bytes": 134,
+      "sha256": "c054a5d306d5a6fcb28be22085f25a36d02514dfa504592ef6c2206c2e42554e",
+      "claimed": "c054a5d306d5a6fcb28be22085f25a36d02514dfa504592ef6c2206c2e42554e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\element.n3",
+      "bytes": 30740,
+      "sha256": "9e33cb7eda0d9f9d04435d94ac8e8ccb3774c94c7280bcbcad6dc422800a1dc0",
+      "claimed": "9e33cb7eda0d9f9d04435d94ac8e8ccb3774c94c7280bcbcad6dc422800a1dc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\element.q42",
+      "bytes": 8315,
+      "sha256": "ff829effd39d4109b893b5be31e8f572d3ac39aadf16190bd2d82950d81363ee",
+      "claimed": "ff829effd39d4109b893b5be31e8f572d3ac39aadf16190bd2d82950d81363ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\element.shacl.ttl",
+      "bytes": 600,
+      "sha256": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5",
+      "claimed": "a057ea033f540de2398b9eb2fa33db4f0f3691a16c4781aee099c4791baec5b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\element.shex",
+      "bytes": 340,
+      "sha256": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4",
+      "claimed": "acf6b233963e52c8f1856999d298d92f3523b7865a0e5f5a5d0ad924473515c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\manifest.q42.yaml",
+      "bytes": 1288,
+      "sha256": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9",
+      "claimed": "8d7be0c82e70c2a78eb591b6e9fbbc2ad8a361d92355a15b4e5f3d5d11eec3f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\native-vault-readback.json",
+      "bytes": 43670,
+      "sha256": "fb3255669db0d63b5c142c319d48ce8875feb5e3508782035fcd20448da08afd",
+      "claimed": "fb3255669db0d63b5c142c319d48ce8875feb5e3508782035fcd20448da08afd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\source-register.json",
+      "bytes": 1143,
+      "sha256": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a",
+      "claimed": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\spatial-rules.n3",
+      "bytes": 460,
+      "sha256": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520",
+      "claimed": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\reference-semantics\\species.md",
+      "bytes": 954,
+      "sha256": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722",
+      "claimed": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\registered-cavity-proof.json",
+      "bytes": 176910,
+      "sha256": "6ab2ea5a34e07f369c9909d4483ec58e6df71d8edb8ffaf686d22a393e7342ae",
+      "claimed": "6ab2ea5a34e07f369c9909d4483ec58e6df71d8edb8ffaf686d22a393e7342ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\right-registered-occupied-interface.json",
+      "bytes": 41159,
+      "sha256": "659b7cfe5022c4e2007be7ab66e80baa3f416beca049d37f4ab8e236a12ab800",
+      "claimed": "659b7cfe5022c4e2007be7ab66e80baa3f416beca049d37f4ab8e236a12ab800"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\source-register.json",
+      "bytes": 1143,
+      "sha256": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a",
+      "claimed": "a7861614c69a8e59ff217b5fb87290801bfc9d63da23a99869cb8ecf6aa68a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\spatial-rules.n3",
+      "bytes": 460,
+      "sha256": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520",
+      "claimed": "b76d0b75d9a47cd651d7bbc4e8014b56a4dc32dceb41d13b705d4c1aa4813520"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\species.md",
+      "bytes": 954,
+      "sha256": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722",
+      "claimed": "2b7189a3592048e7004fb24e5d2a785ffb9466a472c67c28f39cab3c5720e722"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 33632216,
+      "sha256": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152",
+      "claimed": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict-members.json",
+      "bytes": 15130,
+      "sha256": "41232485c2b2518343cd0abd06f9cd097a51eac78ec1a019152181ac67d25c69",
+      "claimed": "41232485c2b2518343cd0abd06f9cd097a51eac78ec1a019152181ac67d25c69"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict.log",
+      "bytes": 507,
+      "sha256": "8b03aaf4260683643577783d2194f0e81a853f703cfc0f7bba56d7a1ed880295",
+      "claimed": "8b03aaf4260683643577783d2194f0e81a853f703cfc0f7bba56d7a1ed880295"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\layer_proof.py",
+      "bytes": 5517,
+      "sha256": "4311e4691adb1977edf9357036657d7e350b4f9d076a0e17191264f4cbd55a7a",
+      "claimed": "4311e4691adb1977edf9357036657d7e350b4f9d076a0e17191264f4cbd55a7a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\anorectal\\export\\anorectal-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601",
+      "claimed": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\anorectal\\export\\anorectal-hiatus.sdfb",
+      "bytes": 216640,
+      "sha256": "4cabb7816ae466f0a825a4c7292f4518bc07afb1bdcb688c7caf1d391592bdb5",
+      "claimed": "4cabb7816ae466f0a825a4c7292f4518bc07afb1bdcb688c7caf1d391592bdb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\anorectal\\export\\sections\\axial-transverse-anorectal-hiatus.json",
+      "bytes": 1488,
+      "sha256": "96d293b98583f96731d6a98c210c096662a9241164004ab9711c798d8eb8545d",
+      "claimed": "96d293b98583f96731d6a98c210c096662a9241164004ab9711c798d8eb8545d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\anorectal\\source.vibe",
+      "bytes": 177396,
+      "sha256": "78eeb0ed8b53d225f521fe5c038613d7d5756bee23df78e6587021a2e1285f28",
+      "claimed": "78eeb0ed8b53d225f521fe5c038613d7d5756bee23df78e6587021a2e1285f28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\urogenital\\export\\sections\\axial-transverse-urogenital-hiatus.json",
+      "bytes": 1484,
+      "sha256": "266fc4cf3926e35f2e8805beb9b4210831f10005bf09a7769613756f20549210",
+      "claimed": "266fc4cf3926e35f2e8805beb9b4210831f10005bf09a7769613756f20549210"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\urogenital\\export\\urogenital-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e",
+      "claimed": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\urogenital\\export\\urogenital-hiatus.sdfb",
+      "bytes": 216640,
+      "sha256": "bf097b012ab0b6deeca7f87cf4c016f2937d60c72b23cfd8dc8bb99749509876",
+      "claimed": "bf097b012ab0b6deeca7f87cf4c016f2937d60c72b23cfd8dc8bb99749509876"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\urogenital\\source.vibe",
+      "bytes": 177019,
+      "sha256": "875a1a35a974d9ceca2a7680e3f8dfa6315b1caf54eedd46f5e76a48de78894e",
+      "claimed": "875a1a35a974d9ceca2a7680e3f8dfa6315b1caf54eedd46f5e76a48de78894e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\export\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae",
+      "claimed": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\export\\dissection-left-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "ab256f09f00091149c5bd3e517512889b19389dcc027b1d6b7779b0a778fb9b3",
+      "claimed": "ab256f09f00091149c5bd3e517512889b19389dcc027b1d6b7779b0a778fb9b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\export\\proof\\left-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f",
+      "claimed": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\export\\sections\\axial-left-ischioanal-fascial-interface.json",
+      "bytes": 1496,
+      "sha256": "9d3e99db9c03509616555fc1a9b850d5cd6781e140fe7c21652a7602d2cb80c1",
+      "claimed": "9d3e99db9c03509616555fc1a9b850d5cd6781e140fe7c21652a7602d2cb80c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\source.vibe",
+      "bytes": 48682,
+      "sha256": "b241e61ad0ef0ffb5e08fd8cb836af6dec75f952b04b6cd01bc16752966b7dc4",
+      "claimed": "b241e61ad0ef0ffb5e08fd8cb836af6dec75f952b04b6cd01bc16752966b7dc4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-occupied-primary-controls\\export\\axial-pelvic-floor-urogenital-anorectal-hiatuses.json",
+      "bytes": 1485,
+      "sha256": "0b8fcfee614e3ff88640479e9d81d3a9b204ee81b6567fb83ad8784dad80a6ad",
+      "claimed": "0b8fcfee614e3ff88640479e9d81d3a9b204ee81b6567fb83ad8784dad80a6ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-occupied-primary-controls\\export\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "3303ecd86e9f33aa2c25dc2e296fd27fd6b7d3d8e6e570da6bd60b30e5b6682b",
+      "claimed": "3303ecd86e9f33aa2c25dc2e296fd27fd6b7d3d8e6e570da6bd60b30e5b6682b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-occupied-primary-controls\\export\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "91fa5595d6828dab10339ea0719a826878d17ce196e8003d9207de59699cab0d",
+      "claimed": "91fa5595d6828dab10339ea0719a826878d17ce196e8003d9207de59699cab0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-occupied-primary-controls\\source.vibe",
+      "bytes": 826,
+      "sha256": "a83d7519730d1afcd284826070361a793aa5ee966e2977859f20510c90903b7b",
+      "claimed": "a83d7519730d1afcd284826070361a793aa5ee966e2977859f20510c90903b7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\export\\dissection-right-ischioanal.10d",
+      "bytes": 1684736,
+      "sha256": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43",
+      "claimed": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\export\\dissection-right-ischioanal.sdfb",
+      "bytes": 1648576,
+      "sha256": "db6e0b29afaf79bde1e3e216a9c2d7e789259e3af6e16fddcf24bcd15bbe0dd0",
+      "claimed": "db6e0b29afaf79bde1e3e216a9c2d7e789259e3af6e16fddcf24bcd15bbe0dd0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7",
+      "claimed": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\export\\sections\\axial-right-ischioanal-fascial-interface.json",
+      "bytes": 1499,
+      "sha256": "e9d9ceca9579e23173510f1197af45a69187b88838ae843575256d854b99f091",
+      "claimed": "e9d9ceca9579e23173510f1197af45a69187b88838ae843575256d854b99f091"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\source.vibe",
+      "bytes": 50159,
+      "sha256": "fc004968c9d260452ab56d4f897bb075acd15dc9c6c983f9446b8862276ae911",
+      "claimed": "fc004968c9d260452ab56d4f897bb075acd15dc9c6c983f9446b8862276ae911"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 389184,
+      "sha256": "9a7728bbe2c791a6e3e361efa0994704bf02e0b9a33383881a1a360465b5bc98",
+      "claimed": "9a7728bbe2c791a6e3e361efa0994704bf02e0b9a33383881a1a360465b5bc98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 222656,
+      "sha256": "ccd1b1051b8d840a5f4e2e042ee7787e03fc7b26f1c06f800e5c5461d58466d2",
+      "claimed": "ccd1b1051b8d840a5f4e2e042ee7787e03fc7b26f1c06f800e5c5461d58466d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 148032,
+      "sha256": "8bb1cbfbe70ee18ffc202d8db7abbf2b78bf752542696320966ecc3cd2813dc0",
+      "claimed": "8bb1cbfbe70ee18ffc202d8db7abbf2b78bf752542696320966ecc3cd2813dc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 214912,
+      "sha256": "a101642cd790de47357b958c734b11b15e79a888a4912630fc71972040fb0774",
+      "claimed": "a101642cd790de47357b958c734b11b15e79a888a4912630fc71972040fb0774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0",
+      "claimed": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff",
+      "claimed": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf",
+      "claimed": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db",
+      "claimed": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_fossa_adipose.10d",
+      "bytes": 21824,
+      "sha256": "ff323b839ea1bb9cbaf7047f220fbdb091568b87f39fc3e2666f94df93c836ba",
+      "claimed": "ff323b839ea1bb9cbaf7047f220fbdb091568b87f39fc3e2666f94df93c836ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_fossa_fascia.10d",
+      "bytes": 35584,
+      "sha256": "bff115485740f2e3c4d0ae036daea15670e48028a5f815d82dd572c7ef42b463",
+      "claimed": "bff115485740f2e3c4d0ae036daea15670e48028a5f815d82dd572c7ef42b463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_fossa_outer.10d",
+      "bytes": 23936,
+      "sha256": "c6b7f1573086f00755eba31e9a1d04f9f7d30b39ddaf380da6f53a81757b776b",
+      "claimed": "c6b7f1573086f00755eba31e9a1d04f9f7d30b39ddaf380da6f53a81757b776b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c",
+      "claimed": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6",
+      "claimed": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699",
+      "claimed": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656",
+      "claimed": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043",
+      "claimed": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444",
+      "claimed": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9",
+      "claimed": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_fossa_adipose.10d",
+      "bytes": 23424,
+      "sha256": "c9e5a981ec2d8511f6e186819bf6df6a803d0fa7afcb3563ef392e38e97d0a83",
+      "claimed": "c9e5a981ec2d8511f6e186819bf6df6a803d0fa7afcb3563ef392e38e97d0a83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_fossa_fascia.10d",
+      "bytes": 35008,
+      "sha256": "3c68a19a8c908845d66acfeaba9cc941e747a8c2e3266be4cd7bb8a26a2991a8",
+      "claimed": "3c68a19a8c908845d66acfeaba9cc941e747a8c2e3266be4cd7bb8a26a2991a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_fossa_outer.10d",
+      "bytes": 23168,
+      "sha256": "b4c77e9b67891e4e5eb63c3ebd79a472cd0c9e7842c6bce033c4a6f16c9f76f3",
+      "claimed": "b4c77e9b67891e4e5eb63c3ebd79a472cd0c9e7842c6bce033c4a6f16c9f76f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d",
+      "claimed": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743",
+      "claimed": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee",
+      "claimed": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249",
+      "claimed": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93",
+      "claimed": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\source.vibe",
+      "bytes": 581075,
+      "sha256": "a38dee116ea7510e84dfad27709ca0b235aec18758b2880a1e8c1b89f6be3ce9",
+      "claimed": "a38dee116ea7510e84dfad27709ca0b235aec18758b2880a1e8c1b89f6be3ce9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\export\\intact-left-ischioanal.10d",
+      "bytes": 426304,
+      "sha256": "18fbdab3d3c11ca3c946d6972412a1c3b76de1c9ee426891a4029b8d95327653",
+      "claimed": "18fbdab3d3c11ca3c946d6972412a1c3b76de1c9ee426891a4029b8d95327653"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\export\\intact-left-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "5ae425c15192b55d31ed348960169d299acb4faccf18a0d0e0c5949197ec3def",
+      "claimed": "5ae425c15192b55d31ed348960169d299acb4faccf18a0d0e0c5949197ec3def"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\export\\materials\\left-ischioanal-adipose.bsdf.json",
+      "bytes": 737,
+      "sha256": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa",
+      "claimed": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\export\\sections\\axial-left-ischioanal-intact-adipose.json",
+      "bytes": 1086,
+      "sha256": "82fdcc983459ee6e2d2cec5131c28ec1a7d7953ab112ae302f8e070a8285157c",
+      "claimed": "82fdcc983459ee6e2d2cec5131c28ec1a7d7953ab112ae302f8e070a8285157c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\source.vibe",
+      "bytes": 25556,
+      "sha256": "28fc3b8a3dc608905caf9c7b8f3ea433aa9439fa2249de188fb0e7e2401488ca",
+      "claimed": "28fc3b8a3dc608905caf9c7b8f3ea433aa9439fa2249de188fb0e7e2401488ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\export\\intact-right-ischioanal.10d",
+      "bytes": 427968,
+      "sha256": "c8b7b787d6d8600c570dfef806e02985c7877665abde1f05dc5d27e5d2be1e13",
+      "claimed": "c8b7b787d6d8600c570dfef806e02985c7877665abde1f05dc5d27e5d2be1e13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\export\\intact-right-ischioanal.sdfb",
+      "bytes": 217792,
+      "sha256": "15ece2460dbfc8ef8cbdde257c65002632f81970d76599abd7cd8852b1aa0af3",
+      "claimed": "15ece2460dbfc8ef8cbdde257c65002632f81970d76599abd7cd8852b1aa0af3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\export\\materials\\right-ischioanal-adipose.bsdf.json",
+      "bytes": 737,
+      "sha256": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa",
+      "claimed": "3fc8196fe5210b5f3f23f2783bfa55063ccbbebf36d76d5dd57df87b86c0eefa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\export\\sections\\axial-right-ischioanal-intact-adipose.json",
+      "bytes": 1086,
+      "sha256": "d07a14233c7a3e9d5a8322773e3d0fcadd691d71fcbfeea623175965e740f4cc",
+      "claimed": "d07a14233c7a3e9d5a8322773e3d0fcadd691d71fcbfeea623175965e740f4cc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\source.vibe",
+      "bytes": 26264,
+      "sha256": "955593f5cbd72d72af873b9bd5bd6c28ea15c48f01f9312e869e957bb00770d0",
+      "claimed": "955593f5cbd72d72af873b9bd5bd6c28ea15c48f01f9312e869e957bb00770d0"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 6352768,
+      "sha256": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379",
+      "claimed": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379"
+    },
+    {
+      "path": "\\\\?\\C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.sdfb",
+      "bytes": 368704,
+      "sha256": "4774a8dacc8b5088a8bd82bba4dd9276313ff977ad24b0564ad8c7a9bc1d80aa",
+      "claimed": "4774a8dacc8b5088a8bd82bba4dd9276313ff977ad24b0564ad8c7a9bc1d80aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\export\\materials\\pelvic-soft-tissue.bsdf.json",
+      "bytes": 737,
+      "sha256": "7243df8b2ead56752a514f41a945aa823e797071c7bea1dc5086ae019fc39823",
+      "claimed": "7243df8b2ead56752a514f41a945aa823e797071c7bea1dc5086ae019fc39823"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\source.vibe",
+      "bytes": 581449,
+      "sha256": "065614de97ff1d667d696dc1a67a1ba31cb265444175a1455dc03e30fc44ec36",
+      "claimed": "065614de97ff1d667d696dc1a67a1ba31cb265444175a1455dc03e30fc44ec36"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native_cap.py",
+      "bytes": 6566,
+      "sha256": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683",
+      "claimed": "568ddf0b86d3284bf5493c69e9f561ca017a6cad7076d5d94c2c42610f141683"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native_pipeline.py",
+      "bytes": 16714,
+      "sha256": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44",
+      "claimed": "2bb1b3b41e7057dd02a7c033855a18ee09f762c7920e59208279e4d2ef143a44"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\physical.py",
+      "bytes": 13544,
+      "sha256": "edf517ab3c963be5d2c06ae7e7a6c48428e102b4b3d833e76ab0f890df7bd7f9",
+      "claimed": "edf517ab3c963be5d2c06ae7e7a6c48428e102b4b3d833e76ab0f890df7bd7f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\release.py",
+      "bytes": 12166,
+      "sha256": "e5dbf76f3ff6bebae7d7ad2ab803c84535686e4f03a68bb5b3f144135c5b46a2",
+      "claimed": "e5dbf76f3ff6bebae7d7ad2ab803c84535686e4f03a68bb5b3f144135c5b46a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\semantics.py",
+      "bytes": 11925,
+      "sha256": "b110f2b3959edb193ab9489bcb05256f39e7e87169928e6edd8bc8998b8f10d5",
+      "claimed": "b110f2b3959edb193ab9489bcb05256f39e7e87169928e6edd8bc8998b8f10d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\history\\before-indexed-adipose\\producer-handoff.json",
+      "bytes": 67956,
+      "sha256": "8e120f25817d933c6c53c8b37f15a3d3ac658fc683584531d1666a1e6d722fad",
+      "claimed": "8e120f25817d933c6c53c8b37f15a3d3ac658fc683584531d1666a1e6d722fad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\history\\before-indexed-adipose\\selection.json",
+      "bytes": 7468,
+      "sha256": "95031b5524de5d76fa8116a115d910229629767e052956252a1f0c107e5e3986",
+      "claimed": "95031b5524de5d76fa8116a115d910229629767e052956252a1f0c107e5e3986"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\native-target-and-plane-qualification.json",
+      "bytes": 20793,
+      "sha256": "7cc31d4dd6eb8680c0d51e60e03666f9294cc15cfdfc0e00d467a79ded7a7eed",
+      "claimed": "7cc31d4dd6eb8680c0d51e60e03666f9294cc15cfdfc0e00d467a79ded7a7eed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\selection.json",
+      "bytes": 7783,
+      "sha256": "83ce1ef942b6f64439b9b1c8ec942229d76fb4b1bf41b9404ce0f9b1e3a45d44",
+      "claimed": "83ce1ef942b6f64439b9b1c8ec942229d76fb4b1bf41b9404ce0f9b1e3a45d44"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 30286773,
+      "sha256": "a33feb661256317d3f609d91b52978cfc5c6e5a7b07e74642cab497d024b889f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 33632216,
+      "sha256": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-occupied-primary-controls\\native.hmc",
+      "bytes": 6384122,
+      "sha256": "a8d4e3ecdd71797943dbb97405dcb7d5d4d58515d9c6c5ebbb4704e5abec60a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-primary-controls\\native.hmc",
+      "bytes": 5380598,
+      "sha256": "1510866929cb613732ffacee2b477fa7308a7986d1ca7631472d42217ed07f22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\geometry\\native.hmc",
+      "bytes": 2244617,
+      "sha256": "e368a92122b680cc2c116ebd7004245d184425bd04392560260b4da4e7764c62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-left\\native.hmc",
+      "bytes": 702956,
+      "sha256": "1cd5a9bb631af61f07b02c1798149e7059053b9655676bc1e5db262497108225"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\intact-right\\native.hmc",
+      "bytes": 702955,
+      "sha256": "02e6097dc96106aefd9cfaa8e71d253a7de2064c654f4e47d33249a65ebafff2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\native.hmc",
+      "bytes": 7330155,
+      "sha256": "779b3d77f617351903f3a3ac2d7edef4b4d41eaf47ea173d0073579da6a8a58c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\native.hmc",
+      "bytes": 1855981,
+      "sha256": "6311d34867834d0217034557e5f5368b0343b7e3c9c8126007d2b529d215a8b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\whole\\native.hmc",
+      "bytes": 6228325,
+      "sha256": "84f59694adc6f6b12b7e75e8858b1a512cbf57dd545cdbc4d7afee9818bf14da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\native.hmc",
+      "bytes": 1855970,
+      "sha256": "2591ea362f63ac8d8c31e5b9768afc68f0fadd536c0013ccecc010e1e86efddf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\whole\\native.hmc",
+      "bytes": 6224227,
+      "sha256": "20d1296a18237183c20d0008d0b0f0563de5499b6c8def5e7db2897c7bbc7ebd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-pad\\native.hmc",
+      "bytes": 568343,
+      "sha256": "3b924a30c55c20d80fd567eb8d96d421fa296d34e8849c2a49c8c398e3c45f91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-refine\\native.hmc",
+      "bytes": 3435544,
+      "sha256": "dbbe66936b386854adab61bc40daaf48fc1bc3163383f168b038913ec539d403"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\native.hmc",
+      "bytes": 1782246,
+      "sha256": "5b04c6805c5119cf9f712c670ed85663dfc496e9a25e24dbc8b30c143f81b43b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\intact-left\\native.hmc",
+      "bytes": 702955,
+      "sha256": "f443a0d2903d82eb84e790a2de13bf90c5e95349280b3017f729dc352abda2e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\intact-right\\native.hmc",
+      "bytes": 702956,
+      "sha256": "2adb8f6e4bb80dba1dc114da727c4032de53a3cd587188b64bc31988c980d7cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\whole\\native.hmc",
+      "bytes": 5736804,
+      "sha256": "2e3d402a87be13777d35304f600972ed81d7e62de5ad208df2859e394153c1bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-left\\native.hmc",
+      "bytes": 572439,
+      "sha256": "6bbf7ba0ef14f6494fb0f8c8a2b8ffa9170023f89fb1c190e5b6ea796ac009a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-right\\native.hmc",
+      "bytes": 572437,
+      "sha256": "fe024120b782104af8fe63c19927752684d2b1bbeec87eae287e144f10af3ba1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\native.hmc",
+      "bytes": 1782261,
+      "sha256": "ea3c839c323f37270bddd5bd4de21fd05b5c646eb60cd5a9437252c9e4ca6786"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\native.hmc",
+      "bytes": 1782142,
+      "sha256": "f14e7eb781a4118a2b130faad0efd476d72d76fb44791bf7bcd170d30d6c9445"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\dissection-right\\native.hmc",
+      "bytes": 546927,
+      "sha256": "ef1e04f8d06c9896f25cddd42315838df762d7d83fa89a29fac938df960c584c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\intact-left\\native.hmc",
+      "bytes": 510047,
+      "sha256": "db73f7ca15300ef82ea122e092546ee49856c61eb4829a25b6e281dbfc3c0fa4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\intact-right\\native.hmc",
+      "bytes": 514145,
+      "sha256": "c689dcd210e013c0f7c2f56eb2b03cfc02ed31f7a445e584f97887694bc3e15e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\anorectal\\native.hmc",
+      "bytes": 669781,
+      "sha256": "040e4381195a297faaf72e54e53c806e51041fda79d28d5f36587ae2395a3d07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\dissection-left\\native.hmc",
+      "bytes": 546923,
+      "sha256": "5604b8bd4625996de60a097b7f6d608887730c6a7024eb26cc8e02a44bd95591"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\urogenital\\native.hmc",
+      "bytes": 669787,
+      "sha256": "f7c4f8f74512f2deeb641790b41c0b9916f81b6ca1ee33e7bdbe502ed210cd1a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 33632216,
+      "sha256": "6509158aca8f6332be1e95147b57c767477cdd73d6531405c578ac762a403152"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.hmc",
+      "bytes": 30286773,
+      "sha256": "a33feb661256317d3f609d91b52978cfc5c6e5a7b07e74642cab497d024b889f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-j\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 6352768,
+      "sha256": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 5348352,
+      "sha256": "bd0ba6cc668892a1cc48d1097b9cac3ecda0c04a491a899281ab5a552ff59303"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 338688,
+      "sha256": "8abefabf13b0d680e2630e6edc60addfff2c8b73d60821540d7b3db3897289e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 172224,
+      "sha256": "2cbc5873a43288f9d0398b8921b0434a03c2e9b3442bb9bdc72a340f44ac94a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 121664,
+      "sha256": "f76e03ff0fd0d2ddd761e081dd2d3ee3278a8a4c09b9e5dc7026f124d7419a0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 189824,
+      "sha256": "c46d98be3a535f12f0e5f9bb208d141391a9fa62d65b9f8a6fcfa25dcb551bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-i\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 5342976,
+      "sha256": "9441b7e1bede1bf7c7f0aa72e2cb435e348ff6810580e35c2b93c4baa245bcc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 338432,
+      "sha256": "698cdce077da133fcdcc16fba0df3512c7161fc5787de5e6c9cd78e6f5bfe113"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 172480,
+      "sha256": "dfe9618c6a82456dcc15bdeaf75a5b7445c9847ed1b7acadefa585ba436e3dff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 122240,
+      "sha256": "c91c4f8694d1f323cbee94a3d5b520097c3954f44154d29dc9756ef4075821ca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 189952,
+      "sha256": "9203f80df75750004d70b4352bec25b05d87bacfcfa0d5d4df29b2e299ed003f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "ba4a205052f85756ffdf47c28b289ce3cba974c15e5909951f9d1e73224d5727"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "35310c6702cc029ca04696c21698c63e5a7c8f255ee1ee1155cfff7880241089"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "3c1a0d523eff5a6fbdcc46ae9177246786dd4583eecfe91f9eae3bb899978a14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "336a31a5ea907394dd023bca7c8b0009f93dfb4b65a109905492709f2f2e178a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-h\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-pad\\export\\dissection-right-ischioanal.10d",
+      "bytes": 251648,
+      "sha256": "c1e1d155d9c232a5f7be084688be6d892e5ee058bf69110f5049842e36734f2f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-g\\dissection-right-pad\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\whole\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 4888384,
+      "sha256": "ce200a5064d014bae44c4026557ed6858e798b60bfeccc1b635534a2f9096ca1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\intact-right\\export\\intact-right-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "0a0538d1e5e8419897ab1fc11bea2008054d7d06e60b46463b31b2d864305d48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\intact-left\\export\\intact-left-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "981b42cc0beb00a7c1a9161f6343db2162c2fbd0c7f716f97764be81f3eac968"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 318464,
+      "sha256": "11f22bdbee5f36b560e45f627b41c8121aac46166a31286ac33120bc6a6bb69b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 194624,
+      "sha256": "750a2c079b7b323b4804c10b06f13c1661a0f3ec9dca03e217b7dc53826c35ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 105664,
+      "sha256": "efb76e3b28d8eae84af90e115b7b2679f0f7f735275f754006673319c081326b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 180096,
+      "sha256": "7423fd114db1c5e5c0ee4030c3d02d727416e5c2ad244495797526d165e141d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 12416,
+      "sha256": "d08079a5ca6286b64012f0356aa2a9a8b6be998ee301fa4195be44b261166dc9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "0154b0f3067506bec65e67a76098f31df6205dd27932be57a5b1e2ed3a04ae2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 14144,
+      "sha256": "9618ac7a7adc2eef9eea980d298966da6cc999f049938687f425e12e316a741b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19008,
+      "sha256": "1d059553b21aea3a7512fc8192609df137f697e1390476b2ae3afd9d75d64bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "308d46cfe4718f7d446758a7e1e3b923eceda593fe8384db583e80b56945b73e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "1d6713ad4e1e71fd594700fac3e5b5d1c1633311b805af759a687914e4da0b38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 12416,
+      "sha256": "9297a3a3e1b278fae7637041e74b2eb666cc31cfde0da529e1d85c719bc0373d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "edac261872d64991b674c03cc6b85a29075017768baf28e6d6e30f5a158ed619"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 14144,
+      "sha256": "5975f734866248bd75f90e880459f50c6ce267fada2d575769bcf84cf8495378"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19008,
+      "sha256": "b0861782a61565b3ce76a468cc7f49b4fc861a8818abc9ddb9dae91e91c017fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "a7d17541978d1f1d6cb67b8b2e1f835badedb36d011fb30c97420216acaf8953"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-f\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 318464,
+      "sha256": "0742d2d07ea1ba4e5e1a118653f88afa2336749422e4c9ad7b574868dfe08540"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 194880,
+      "sha256": "ff6bf6d11eee46b293de7d068419a4685e904aaaf4a89d4db1abf3a948fdb888"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 105664,
+      "sha256": "efb76e3b28d8eae84af90e115b7b2679f0f7f735275f754006673319c081326b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 180096,
+      "sha256": "7391386887b71fbe53e2e7ad108b6b1f9172fa3124d050ed76d3b5243ce6307b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 12416,
+      "sha256": "d08079a5ca6286b64012f0356aa2a9a8b6be998ee301fa4195be44b261166dc9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "0154b0f3067506bec65e67a76098f31df6205dd27932be57a5b1e2ed3a04ae2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 16320,
+      "sha256": "b2940bb5783f7cac47561b0d8e69387fc23a50fc72518257d42e3fb34881bc30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19008,
+      "sha256": "1d059553b21aea3a7512fc8192609df137f697e1390476b2ae3afd9d75d64bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "308d46cfe4718f7d446758a7e1e3b923eceda593fe8384db583e80b56945b73e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "1d6713ad4e1e71fd594700fac3e5b5d1c1633311b805af759a687914e4da0b38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "0a0b9242c22fe2a962c7862dea401c6e278ca02eaa99a3f8e6ebd88dd9582358"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 12416,
+      "sha256": "9297a3a3e1b278fae7637041e74b2eb666cc31cfde0da529e1d85c719bc0373d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "edac261872d64991b674c03cc6b85a29075017768baf28e6d6e30f5a158ed619"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 16320,
+      "sha256": "a959cdb3eeedfde927b948b6683450c864f8ab84ee6f0bbf586c2bb6b1f346f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19008,
+      "sha256": "b0861782a61565b3ce76a468cc7f49b4fc861a8818abc9ddb9dae91e91c017fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "a7d17541978d1f1d6cb67b8b2e1f835badedb36d011fb30c97420216acaf8953"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-right\\export\\dissection-right-ischioanal.10d",
+      "bytes": 253952,
+      "sha256": "7be4b0ba31d17020e0b28fe37451dc37476dac8f62ae36737b1693e3573d530e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-d\\dissection-right\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\anatomy\\pelvis.10d",
+      "bytes": 317376,
+      "sha256": "4da419c863777924d52ea270a3414f136435d6cbb4f228b05e8ec1baf3e7b84a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 194368,
+      "sha256": "092d4d3825a0cb4f49039ce6b50254c5c1bfd63fd547c44e9674af85674d1ef7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 103360,
+      "sha256": "3a9f9efce91b1a25384a20c04da24d7bcfa187da8341bd56b9d07d6ea55a6b9f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 179776,
+      "sha256": "5645193190c284a0fd52f1861ffb9523e39814bc63d93512ad9c84829cfaa726"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 21824,
+      "sha256": "4f333ba3c67ef0d6f6360072574d3314db3ff9c1829d8a262b24a9c9939776ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_arch.10d",
+      "bytes": 12416,
+      "sha256": "12851f197a016d33e3495714020b8a12ae2927397b2e6abce2a5d1d1beee9476"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "0154b0f3067506bec65e67a76098f31df6205dd27932be57a5b1e2ed3a04ae2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_fat.10d",
+      "bytes": 21440,
+      "sha256": "d7f141fc1a27ea7b07fb3c388c32e247adf5c410f1c059de1a13982da8e50b66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_membrane.10d",
+      "bytes": 16320,
+      "sha256": "b2940bb5783f7cac47561b0d8e69387fc23a50fc72518257d42e3fb34881bc30"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_obturator.10d",
+      "bytes": 19008,
+      "sha256": "98b72d0e3b9633cc98a38db4e29ea58b2cf4444a7a75569328ac92913db00c61"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "308d46cfe4718f7d446758a7e1e3b923eceda593fe8384db583e80b56945b73e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "1d6713ad4e1e71fd594700fac3e5b5d1c1633311b805af759a687914e4da0b38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "0a0b9242c22fe2a962c7862dea401c6e278ca02eaa99a3f8e6ebd88dd9582358"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_arch.10d",
+      "bytes": 12416,
+      "sha256": "06b945bce6baa98bf00e4f4bb3df6dfb4e456976027aedf2d250e745637db4e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "edac261872d64991b674c03cc6b85a29075017768baf28e6d6e30f5a158ed619"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_fat.10d",
+      "bytes": 23168,
+      "sha256": "8ac52b6349e2b4f475a69a7965420d1f135f5d9a9251f7882a0a83a2babf35d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_membrane.10d",
+      "bytes": 16320,
+      "sha256": "a959cdb3eeedfde927b948b6683450c864f8ab84ee6f0bbf586c2bb6b1f346f9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_obturator.10d",
+      "bytes": 19008,
+      "sha256": "9df4508d659b4cfd61e1fcc958671714d493bc98d2f466420bbe64a392865151"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "a7d17541978d1f1d6cb67b8b2e1f835badedb36d011fb30c97420216acaf8953"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19776,
+      "sha256": "e9c996f7519383654d47969c185ea0defab9d12c8713c459b8fa7a884b24de19"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-c\\geometry\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\intact-right\\export\\intact-right-ischioanal.10d",
+      "bytes": 242112,
+      "sha256": "4ed7ae6c19ec6ce7ab297ee28e8b9ce093f8f17f69af5d406556139ae5d08126"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\intact-left\\export\\intact-left-ischioanal.10d",
+      "bytes": 240448,
+      "sha256": "d1f42d4a272e2acfe752e4f54c28ce38051dbf7b1ca058ba090f4651c0bf0ede"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-b\\dissection-right\\export\\dissection-right-ischioanal.10d",
+      "bytes": 253952,
+      "sha256": "7be4b0ba31d17020e0b28fe37451dc37476dac8f62ae36737b1693e3573d530e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-a\\dissection-left\\export\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 6352768,
+      "sha256": "c938e74d36e839f45dd2a21736b6e2169b3cb45184fab4eb582a4e117930b379"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\anatomy\\pelvis.10d",
+      "bytes": 389184,
+      "sha256": "9a7728bbe2c791a6e3e361efa0994704bf02e0b9a33383881a1a360465b5bc98"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 222656,
+      "sha256": "ccd1b1051b8d840a5f4e2e042ee7787e03fc7b26f1c06f800e5c5461d58466d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 148032,
+      "sha256": "8bb1cbfbe70ee18ffc202d8db7abbf2b78bf752542696320966ecc3cd2813dc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 214912,
+      "sha256": "a101642cd790de47357b958c734b11b15e79a888a4912630fc71972040fb0774"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_fossa_adipose.10d",
+      "bytes": 21824,
+      "sha256": "ff323b839ea1bb9cbaf7047f220fbdb091568b87f39fc3e2666f94df93c836ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_fossa_fascia.10d",
+      "bytes": 35584,
+      "sha256": "bff115485740f2e3c4d0ae036daea15670e48028a5f815d82dd572c7ef42b463"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_fossa_outer.10d",
+      "bytes": 23936,
+      "sha256": "c6b7f1573086f00755eba31e9a1d04f9f7d30b39ddaf380da6f53a81757b776b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_fossa_adipose.10d",
+      "bytes": 23424,
+      "sha256": "c9e5a981ec2d8511f6e186819bf6df6a803d0fa7afcb3563ef392e38e97d0a83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_fossa_fascia.10d",
+      "bytes": 35008,
+      "sha256": "3c68a19a8c908845d66acfeaba9cc941e747a8c2e3266be4cd7bb8a26a2991a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_fossa_outer.10d",
+      "bytes": 23168,
+      "sha256": "b4c77e9b67891e4e5eb63c3ebd79a472cd0c9e7842c6bce033c4a6f16c9f76f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\proof\\left-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\anorectal-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\dissection-right-ischioanal.10d",
+      "bytes": 1684736,
+      "sha256": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\intact-left-ischioanal.10d",
+      "bytes": 426304,
+      "sha256": "18fbdab3d3c11ca3c946d6972412a1c3b76de1c9ee426891a4029b8d95327653"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\intact-right-ischioanal.10d",
+      "bytes": 427968,
+      "sha256": "c8b7b787d6d8600c570dfef806e02985c7877665abde1f05dc5d27e5d2be1e13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\windows\\urogenital-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 5348352,
+      "sha256": "bd0ba6cc668892a1cc48d1097b9cac3ecda0c04a491a899281ab5a552ff59303"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.10d",
+      "bytes": 5348352,
+      "sha256": "bd0ba6cc668892a1cc48d1097b9cac3ecda0c04a491a899281ab5a552ff59303"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\anatomy\\pelvis.10d",
+      "bytes": 338688,
+      "sha256": "8abefabf13b0d680e2630e6edc60addfff2c8b73d60821540d7b3db3897289e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 172224,
+      "sha256": "2cbc5873a43288f9d0398b8921b0434a03c2e9b3442bb9bdc72a340f44ac94a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 121664,
+      "sha256": "f76e03ff0fd0d2ddd761e081dd2d3ee3278a8a4c09b9e5dc7026f124d7419a0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 189824,
+      "sha256": "c46d98be3a535f12f0e5f9bb208d141391a9fa62d65b9f8a6fcfa25dcb551bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\proof\\left-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\anorectal-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\dissection-right-ischioanal.10d",
+      "bytes": 1684736,
+      "sha256": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\intact-left-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "981b42cc0beb00a7c1a9161f6343db2162c2fbd0c7f716f97764be81f3eac968"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\intact-right-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "0a0538d1e5e8419897ab1fc11bea2008054d7d06e60b46463b31b2d864305d48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\windows\\urogenital-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\anatomy\\pelvis.10d",
+      "bytes": 338688,
+      "sha256": "8abefabf13b0d680e2630e6edc60addfff2c8b73d60821540d7b3db3897289e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\controls\\axial-pelvic-floor-urogenital-anorectal-hiatuses.10d",
+      "bytes": 172224,
+      "sha256": "2cbc5873a43288f9d0398b8921b0434a03c2e9b3442bb9bdc72a340f44ac94a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\controls\\coronal-levator-ani-obturator-ischioanal-fossae.10d",
+      "bytes": 121664,
+      "sha256": "f76e03ff0fd0d2ddd761e081dd2d3ee3278a8a4c09b9e5dc7026f124d7419a0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\controls\\midsagittal-puborectalis-perineal-body.10d",
+      "bytes": 189824,
+      "sha256": "c46d98be3a535f12f0e5f9bb208d141391a9fa62d65b9f8a6fcfa25dcb551bb0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\anal-conduit-boundary.10d",
+      "bytes": 21440,
+      "sha256": "9c908b9c88d22d05f70939fd1d373dd9c338cfb54a589731d384ce8b9ca609a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\anal_sphincter_wall.10d",
+      "bytes": 19328,
+      "sha256": "ff6f44a2d7337c131c3a0845fff45e90c5f291b4aff6acdc61cf0f0c2d1a31ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_arch.10d",
+      "bytes": 19328,
+      "sha256": "0b398fab3f99860e43d683f205a3d34a634fbd7b969fcdf6331a056317d2fccf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "740e2ff8e9c35f0f99315ab5ca0510d15e8b9fe19c3462eb5b1ca075bff212db"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_fascia_and_retained_fat.10d",
+      "bytes": 24000,
+      "sha256": "63af4065c12b2d54115aeda7ecfae8a25def0e2dc220c4ab1ff8b06a01ccb24b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_membrane.10d",
+      "bytes": 13888,
+      "sha256": "99e34ea902aeb84a43ab9d67df5dbcc647b675f11191f58cd6d85ae01057dd6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d532c8f29fda638a7e65417bc4b72b66d1356e1f369f5a93031ec60e4adc8bc6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\left_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "9e97d093cd2f3d21d67ec03a99d425afdfb28e1ed7539be9b9c039b9f4a40699"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\pelvic-diaphragm.10d",
+      "bytes": 163840,
+      "sha256": "777111cb8b0dd3ae3f0667f5b1eee9975a6ba4d2c02375db48b0e5305e97e656"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\perineal_body.10d",
+      "bytes": 10112,
+      "sha256": "b04b110f98e889c30b19b76d4bcdb909b88b9791dd37c0783e06593e281bd043"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_arch.10d",
+      "bytes": 19328,
+      "sha256": "617cf87b87ef6e273f41fda589f4c818ccb9a6bc694637f236e4765c4ffdb444"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_deep_pouch_muscle.10d",
+      "bytes": 8960,
+      "sha256": "e9ade2a6c5454fa1997423c6f8e200b561fe681d8939e5dc68d7e4d0111ccad9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_fascia_and_retained_fat.10d",
+      "bytes": 23168,
+      "sha256": "abd14e6265b2d997e357e2c01ad120798d414505643bc8235e77cf253caaf7f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_membrane.10d",
+      "bytes": 13888,
+      "sha256": "c34461eaff9977aa4f3a5fde8396b7ee848099b5f2ad30860015cd8bddbec54d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_obturator.10d",
+      "bytes": 19328,
+      "sha256": "d07d944fe8af602f837a944143a46c8e0ab4e078b4aba19884d198af9e8b3743"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\right_superficial_pouch_muscle.10d",
+      "bytes": 10176,
+      "sha256": "86e7eaf8f44d7005cf5bc7556322b3033ffa542681c61132649c6123df2ebbee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\urethral_sphincter_wall.10d",
+      "bytes": 19392,
+      "sha256": "29b4c965104aca0dd805008df294c157bc48b819b8f210b51bc02936fbd0a249"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\parts\\uro-conduit-boundary.10d",
+      "bytes": 21376,
+      "sha256": "04e53dc0879de293c052b52250e6fdd83ae67986a6bbe76e2f8c295b9a077c93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\proof\\left-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "dcbf5f77479eafdcf118189630d6f8a5c6c5539d6b628cc364b38b8be393f93f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\proof\\right-removed-fat-boundary.10d",
+      "bytes": 22592,
+      "sha256": "b2acdcd1cce80ba7c186df34b6cb854d331bf741573a5fd7f95b59f2f6fb56a7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\anorectal-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "79eb404f0c35344919753d6176497c48972a41baf5d33ceebf7509957e8a5601"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\dissection-left-ischioanal.10d",
+      "bytes": 254528,
+      "sha256": "a60e5cd8aee31693ab7c8d1d2d9ea0d6cf92e3825136e7bfcf9dcdf4d8b1c2ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\dissection-right-ischioanal.10d",
+      "bytes": 1684736,
+      "sha256": "6869c005460970241c7e5decfdb8d852100a34eac706c043e5a9f890457b8d43"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\intact-left-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "981b42cc0beb00a7c1a9161f6343db2162c2fbd0c7f716f97764be81f3eac968"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\intact-right-ischioanal.10d",
+      "bytes": 428288,
+      "sha256": "0a0538d1e5e8419897ab1fc11bea2008054d7d06e60b46463b31b2d864305d48"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\windows\\urogenital-hiatus.10d",
+      "bytes": 257280,
+      "sha256": "87a4c5aef926ff625903cecf89a572f2e6a698ec39e39dbfa3bcaaf8bbda027e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\element.q42",
+      "bytes": 8315,
+      "sha256": "ff829effd39d4109b893b5be31e8f572d3ac39aadf16190bd2d82950d81363ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8315,
+      "sha256": "ccc235dd7dde195a2eb1cf20747e7281cbe606bbfa1dff9583a06c7ab97d8286"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8732,
+      "sha256": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8732,
+      "sha256": "2c9ff89f5216bfb405cc9eb9f87f0be7ad9a5319013a2abd871aa0cdc483fdbd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\element.q42",
+      "bytes": 8732,
+      "sha256": "53cd6c9deee0fe1317ffbe8c26df428aba90f37c22d8989ff129b7e2b8bcfa73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\element.q42",
+      "bytes": 8315,
+      "sha256": "ff829effd39d4109b893b5be31e8f572d3ac39aadf16190bd2d82950d81363ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8315,
+      "sha256": "ccc235dd7dde195a2eb1cf20747e7281cbe606bbfa1dff9583a06c7ab97d8286"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 8315,
+      "sha256": "ff829effd39d4109b893b5be31e8f572d3ac39aadf16190bd2d82950d81363ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2.q42",
+      "bytes": 8315,
+      "sha256": "ccc235dd7dde195a2eb1cf20747e7281cbe606bbfa1dff9583a06c7ab97d8286"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-primary-controls\\export\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "703d9ba9893e000ad9a3a5d0bed08b8eeb3ba6f2f4d6e8a0c56627764f380e33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\history\\unscored-exact-primary\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "91fa5595d6828dab10339ea0719a826878d17ce196e8003d9207de59699cab0d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\history\\unscored-exact-primary\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "703d9ba9893e000ad9a3a5d0bed08b8eeb3ba6f2f4d6e8a0c56627764f380e33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\history\\unscored-exact-primary\\midsagittal-puborectalis-perineal-body.json",
+      "bytes": 1483,
+      "sha256": "703d9ba9893e000ad9a3a5d0bed08b8eeb3ba6f2f4d6e8a0c56627764f380e33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\native-exact-primary-controls\\export\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "55523011e15f84f34001f1c144b37c5589b1e357556bfe2be47c3c15953fd357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical-occupied\\strict\\export\\history\\unscored-exact-primary\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "3303ecd86e9f33aa2c25dc2e296fd27fd6b7d3d8e6e570da6bd60b30e5b6682b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\strict\\export\\history\\unscored-exact-primary\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "55523011e15f84f34001f1c144b37c5589b1e357556bfe2be47c3c15953fd357"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3\\canonical\\export\\history\\unscored-exact-primary\\coronal-levator-ani-obturator-ischioanal-fossae.json",
+      "bytes": 1485,
+      "sha256": "55523011e15f84f34001f1c144b37c5589b1e357556bfe2be47c3c15953fd357"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

@@ -1,0 +1,9 @@
+{
+  "job": "MUSC-PELVIC-FLOOR",
+  "assetId": "urn:qualia:anatomy:medical-atlas:muscular:adult-reference:female-bilateral-levator-ani-puborectalis-pubococcygeus-iliococcygeus-coccygeus-obturator-internus-perineal-membrane-ischioanal-fossae-and-sphincters-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Synthetic adult female pelvic diaphragm and perineal teaching preparation in registered metric coordinates. Bilateral levator relief, coccygeus, obturator internus and tendinous arch, perineal membrane, superficial and deep pouch tissue, perineal body, external urethral and anal sphincters, and intact paired ischioanal adipose.",
+  "openScope": "Supports illustrative anatomical relationships and registered transverse sections. The urogenital preparation shows the anterior vaginal/levator conduit, with a separate urethral sphincter sleeve. Finite local windows do not model full organ courses, innervation, active recruitment, continence pressure or donor variation. The fat-occupied fossa sections show surfaces exposed by a registered teaching removal. They do not label living ischioanal tissue as a fluid lumen. Both levator teaching windows are bounded registered samples. The intact canonical MESH has explicit bilateral adipose and inward fascia constituents, with measured thin interface gaps. Separate exact same-frame native MAT4 adipose leaves retain tissue-specific rendering, while the primary overview uses one soft-tissue material.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave80\\musc-pelvic-floor-perineum-r3"
+}
